@@ -1,3 +1,5 @@
+Here we have a compilation of model weights with their respective training and prediction configuration files.
+
 ## Robust virtual staining of landmark organelles
 bioRxiv, 2024. DOI: [10.1101/2024.05.31.596901](https://doi.org/10.1101/2024.05.31.596901)
 - [VSCyto3D](https://public.czbiohub.org/comp.micro/viscy/VS_models/VSCyto3D)
