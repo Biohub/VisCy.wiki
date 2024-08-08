@@ -30,11 +30,15 @@ cd ./VSNeuromast/timelapse_finetine_1hr_dT_downsample_lr1e-4_45epoch_clahe_v5 #T
 viscy fit -c config.yml
 ```
 ### Inference
+#### CLI
 To run inference with the *VSNeuromast* model, use the following command:
 ```bash
 cd ./VSNeuromast #TODO: Navigate to the directory you downloaded the model
 viscy predict -c config.yml
 ```
+#### python script
+Check out the example [demo_vsneuromast.py](https://github.com/mehta-lab/VisCy/blob/67206784aceef70917d2cb3a953981bc8f831b61/examples/virtual_staining/VS_model_inference/demo_vsneuromast.py)
+
 ## VSCyto3D
 ### Setup
 Choose a directory to download the data and run this shell script
@@ -57,11 +61,15 @@ cd ./VSCyto3D #TODO: Navigate to the directory you downloaded the model
 viscy fit -c config.yml
 ```
 ### Inference
+#### CLI
 To run inference with the *VSCyto3d* model, use the following command:
 ```bash
 cd ./VSCyto3D #TODO: Navigate to the directory you downloaded the model
 viscy predict -c config.yml
 ```
+#### python script
+Checkout out the example [demo_vscyto3d.py](https://github.com/mehta-lab/VisCy/blob/67206784aceef70917d2cb3a953981bc8f831b61/examples/virtual_staining/VS_model_inference/demo_vscyto3d.py)
+
 
 ## VSCyto2D
 ### Setup
@@ -91,10 +99,14 @@ cd ./VSCyto2D #TODO: Navigate to the directory you downloaded the model
 python finetune.py
 ```
 ### Inference
+
+#### CLI
 To run inference with the *VSCyto3d* model, use the following command:
 ```bash
 viscy predict -c config.yml
 ```
+#### python script
+Checkout the example [demo_vscyto2d.py](https://github.com/mehta-lab/VisCy/blob/67206784aceef70917d2cb3a953981bc8f831b61/examples/virtual_staining/VS_model_inference/demo_vscyto2d.py)
 
 ## Additional resources
 - Checkout the library of virtual staining models [here](https://github.com/mehta-lab/VisCy.wiki/blob/03d643f381922781a7412ed5e921474dbff88c9e/Library-of-virtual-staining-(VS)-Models.md)
