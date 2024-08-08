@@ -83,12 +83,12 @@ wget -m -np -nH --cut-dirs=3 -R "index.html*" "https://public.czbiohub.org/comp.
 #### Pre-training
 ```python 
 cd ./VSCyto2D #TODO: Navigate to the directory you downloaded the model
-python 
+python pretrain.py
 ```
 #### Fine-tunning
 ```python
 cd ./VSCyto2D #TODO: Navigate to the directory you downloaded the model
-python 
+python finetune.py
 ```
 ### Inference
 To run inference with the *VSCyto3d* model, use the following command:
