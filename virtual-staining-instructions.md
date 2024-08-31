@@ -2,7 +2,7 @@
 This guide provides detailed instructions on how to train and run inference using the VisCy CLI or python scrips for the different virtual staining models: *VSNeuromast*, *VSCyto2D*, and *VSCyto3D*.
 
 ## Prerequisites
-Ensure you have followed the installation instructions [here](https://github.com/mehta-lab/VisCy/blob/4e24dc9b5fd0d20ddabab554349286c472b43a87/README.md)
+Ensure you have followed the installation instructions [here](https://github.com/mehta-lab/VisCy/blob/main/README.md)
 
 **Note:** for all the following tasks you will need to activate the environment:
 ```
@@ -68,7 +68,7 @@ cd ./VSCyto3D #TODO: Navigate to the directory you downloaded the model
 viscy predict -c config.yml
 ```
 #### python script
-Checkout out the example [demo_vscyto3d.py](https://github.com/mehta-lab/VisCy/blob/67206784aceef70917d2cb3a953981bc8f831b61/examples/virtual_staining/VS_model_inference/demo_vscyto3d.py)
+Checkout out the example [demo_vscyto3d.py](https://github.com/mehta-lab/VisCy/blob/main/examples/virtual_staining/VS_model_inference/demo_vscyto3d.py)
 
 
 ## VSCyto2D
@@ -106,8 +106,8 @@ To run inference with the *VSCyto3d* model, use the following command:
 viscy predict -c config.yml
 ```
 #### python script
-Checkout the example [demo_vscyto2d.py](https://github.com/mehta-lab/VisCy/blob/67206784aceef70917d2cb3a953981bc8f831b61/examples/virtual_staining/VS_model_inference/demo_vscyto2d.py)
+Checkout the example [demo_vscyto2d.py](https://github.com/mehta-lab/VisCy/blob/main/examples/virtual_staining/VS_model_inference/demo_vscyto2d.py)
 
 ## Additional resources
-- Checkout the library of virtual staining models [here](https://github.com/mehta-lab/VisCy.wiki/blob/03d643f381922781a7412ed5e921474dbff88c9e/Library-of-virtual-staining-(VS)-Models.md)
-- Checkout the demos and other examples [here](https://github.com/mehta-lab/VisCy/blob/f1f0288cab2c27f745ceed6b863773dddd198261/examples/virtual_staining)
+- Checkout the library of virtual staining models [here](https://github.com/mehta-lab/VisCy.wiki/blob/main/Library-of-virtual-staining-(VS)-Models.md)
+- Checkout the demos and other examples [here](https://github.com/mehta-lab/VisCy/blob/main/examples/virtual_staining)
