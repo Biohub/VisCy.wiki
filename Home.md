@@ -1,6 +1,6 @@
 # Welcome to the VisCy wiki!
 
-## Virtual staining
+## Image translation (virtual staining)
 
 - [Virtual Staining Recipes](https://github.com/mehta-lab/VisCy/wiki/virtual-staining-instructions)
 - [Library of virtual staining (VS) models](https://github.com/mehta-lab/VisCy/wiki/Library-of-virtual-staining-(VS)-Models)
