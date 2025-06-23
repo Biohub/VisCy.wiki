@@ -4,7 +4,7 @@ This feature can be turned on by setting `trainer.precision` to `"16-mixed"`.
 While AMP reduces VRAM usage and can speed up training when the task is GPU-bound,
 it may have issues with numerical stability and slower convergence.
 
-For example, when training a 3D-LUNeXt model,
+For example, when training a UNeXt2 model,
 some voxels can overflow (left: AMP, right: 32-bit):
 
 <img width="512" alt="image" src="https://github.com/mehta-lab/VisCy/assets/67518483/5db83fd0-789a-4a37-b833-2e2306229507">
