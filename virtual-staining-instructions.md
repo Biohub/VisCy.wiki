@@ -1,4 +1,5 @@
 # VisCy Guide for Virtual Staining Models
+
 This guide provides detailed instructions on how to train and run inference using the VisCy CLI or python scrips for the different virtual staining models: *VSNeuromast*, *VSCyto2D*, and *VSCyto3D*.
 
 ## Prerequisites
@@ -101,12 +102,14 @@ python finetune.py
 ### Inference
 
 #### CLI
-To run inference with the *VSCyto3d* model, use the following command:
+
+To run inference with the *VSCyto2d* model, use the following command:
 ```bash
 viscy predict -c config.yml
 ```
-#### python script
-Checkout the example [demo_vscyto2d.py](https://github.com/mehta-lab/VisCy/blob/main/examples/virtual_staining/VS_model_inference/demo_vscyto2d.py)
+#### API
+
+See this online [tutorial](https://virtualcellmodels.cziscience.com/quickstart/cytoland-quickstart).
 
 ## Additional resources
 - Checkout the library of virtual staining models [here](https://github.com/mehta-lab/VisCy.wiki/blob/main/Library-of-virtual-staining-(VS)-Models.md)
